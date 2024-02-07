@@ -1,4 +1,6 @@
 ## SHA
+![image](https://github.com/kkli08/HMAC/assets/77185597/a5dc21b7-53c4-4e3c-be3d-f4727f3de02f)
+
 ```c
 input string --> padding (binary) 
 (Message length at the end 128 bits hexa decimal) 
@@ -13,6 +15,6 @@ input string --> padding (binary)
 
 [detailed explained (SHA)](https://www.youtube.com/watch?v=JViXozmJnSk)
 
-[Secure Hashing Algorithm (SHA) - Udacity](https://www.youtube.com/watch?v=5OVb4I5fhKI)
+[SHA read --> real useful explanation](https://brilliant.org/wiki/secure-hashing-algorithms/#:~:text=Secure%20Hash%20Algorithms%2C%20also%20known,modular%20additions%2C%20and%20compression%20functions.)
 
 [Securing Stream Ciphers (HMAC) - Computerphile](https://www.youtube.com/watch?v=wlSG3pEiQdc)
