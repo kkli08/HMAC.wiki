@@ -1,2 +1,2 @@
 ## Reference
-[Securing Stream Ciphers (HMAC) - Computerphile](https://www.youtube.com/watch?v=wlSG3pEiQdc)
+[Securing Stream Ciphers (HMAC) - Computerphile youtube](https://www.youtube.com/watch?v=wlSG3pEiQdc)
