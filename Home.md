@@ -113,6 +113,15 @@ Here's how HMAC is typically used in a scenario with a sender and receiver:
 
 This process relies on the cryptographic strength of the hash function and the secrecy of the key. It's important to note that HMAC doesn't hide or encrypt the original data. If confidentiality (privacy of the message content) is also required, the data should be encrypted using a suitable encryption algorithm before being sent, in addition to being authenticated with HMAC.
 
+## Integrity and authenticity
+Integrity and authenticity are key concepts in information security, particularly when discussing the protection and trustworthiness of data. Here's what they each stand for:
+
+1. **Integrity**: This refers to the assurance that data has not been altered in an unauthorized manner from its original form. Data integrity is crucial in many contexts, such as financial transactions, legal documents, and scientific research, where any unauthorized change, whether accidental or malicious, could lead to incorrect decisions, misinterpretations, or fraudulent activities. For example, if you receive an email that has been tampered with during transit, its integrity has been compromised. Mechanisms like cryptographic hash functions and HMAC are used to ensure data integrity.
+
+2. **Authenticity**: Authenticity is about verifying the genuineness of data. It answers the question, "Did this data really come from the claimed source?" In the context of communication or data exchange, authenticity ensures that the data was indeed sent by the purported sender and not an imposter. This is crucial in preventing identity spoofing or masquerading attacks. For instance, when a bank sends you a notification, authenticity measures ensure that the message is genuinely from the bank and not from a malicious actor pretending to be the bank. Digital signatures and HMAC (when a shared secret key is used) are common methods to assure authenticity.
+
+Both integrity and authenticity are vital for maintaining the trustworthiness and security of data in digital communications and storage. They help in ensuring that the data received is exactly what was sent and that it indeed comes from a legitimate source, which is fundamental in many security protocols and applications.
+
 ## Reference
 [Secure Hashing Algorithm (SHA) - Computerphile](https://www.youtube.com/watch?v=DMtFhACPnTY)
 
