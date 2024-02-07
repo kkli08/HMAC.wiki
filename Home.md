@@ -87,6 +87,8 @@ The ipad (inner pad) is **a sequence of bytes used to XOR with the secret key be
  ipad - 00110110 
  opad - 01011100
 ```
+![image](https://github.com/kkli08/HMAC/assets/77185597/4126a7c7-c7bd-4313-b0df-885e2861be4f)
+
 **Now we have to calculate S bits** 
 * K+ is EXORed with ipad and the result is S1 bits which is equivalent to b bits since both K+ and ipad are b bits. We have to append S1 with plain text messages. Let P be the plain text message. 
 * S1, p0, p1 upto Pm each is b bits. m is the number of plain text blocks. P0 is plain text block and b is plain text block size. After appending S1 to Plain text we have to apply HASH algorithm (any variant). Simultaneously we have to apply initialization vector (IV) which is a buffer of size n-bits. The result produced is therefore n-bit hashcode i.e H( S1 || M ). 
