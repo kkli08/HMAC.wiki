@@ -1,3 +1,11 @@
+## SHA
+```c
+input string --> padding (binary) (Message length at the end 128 bits hexa decimal) --> 896 + 126 = 1024 (SHA512)
+<----M1----> <----M2----> <----M3---->
+  1024 bits   1024 bits     1024 bits
+     |
+     F
+```
 ## Reference
 [Secure Hashing Algorithm (SHA) - Computerphile](https://www.youtube.com/watch?v=DMtFhACPnTY)
 
