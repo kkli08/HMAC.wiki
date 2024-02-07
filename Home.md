@@ -113,7 +113,7 @@ Here's how HMAC is typically used in a scenario with a sender and receiver:
 
 This process relies on the cryptographic strength of the hash function and the secrecy of the key. It's important to note that HMAC doesn't hide or encrypt the original data. If confidentiality (privacy of the message content) is also required, the data should be encrypted using a suitable encryption algorithm before being sent, in addition to being authenticated with HMAC.
 
-## Integrity and authenticity
+## Integrity and Authenticity
 Integrity and authenticity are key concepts in information security, particularly when discussing the protection and trustworthiness of data. Here's what they each stand for:
 
 1. **Integrity**: This refers to the assurance that data has not been altered in an unauthorized manner from its original form. Data integrity is crucial in many contexts, such as financial transactions, legal documents, and scientific research, where any unauthorized change, whether accidental or malicious, could lead to incorrect decisions, misinterpretations, or fraudulent activities. For example, if you receive an email that has been tampered with during transit, its integrity has been compromised. Mechanisms like cryptographic hash functions and HMAC are used to ensure data integrity.
