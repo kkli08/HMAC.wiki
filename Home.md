@@ -15,6 +15,6 @@ input string --> padding (binary)
 
 [detailed explained (SHA)](https://www.youtube.com/watch?v=JViXozmJnSk)
 
-[SHA read --> real useful explanation](https://brilliant.org/wiki/secure-hashing-algorithms/#:~:text=Secure%20Hash%20Algorithms%2C%20also%20known,modular%20additions%2C%20and%20compression%20functions.)
+[SHA read --> truely useful explanation](https://brilliant.org/wiki/secure-hashing-algorithms/#:~:text=Secure%20Hash%20Algorithms%2C%20also%20known,modular%20additions%2C%20and%20compression%20functions.)
 
 [Securing Stream Ciphers (HMAC) - Computerphile](https://www.youtube.com/watch?v=wlSG3pEiQdc)
