@@ -1,2 +1,3 @@
 ## Reference
-[Securing Stream Ciphers (HMAC) - Computerphile youtube](https://www.youtube.com/watch?v=wlSG3pEiQdc)
+[SHA: Secure Hashing Algorithm - Computerphile](https://www.youtube.com/watch?v=DMtFhACPnTY)
+[Securing Stream Ciphers (HMAC) - Computerphile](https://www.youtube.com/watch?v=wlSG3pEiQdc)
