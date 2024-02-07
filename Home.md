@@ -65,6 +65,7 @@ A5 (for GSM cellular networks).
 ```
 HMAC = hashFunc(secret key + message)
 ```
+[HMAC explained](https://www.youtube.com/watch?v=MKn3cxFNN1I)
 **Secret Key**
 * In the HMAC process, cryptographic keys play a crucial role. The operation begins when both the sender and receiver of a message agree on a secret key. This key will be used in the hashing process, ensuring that both parties can verify the authenticity of the message. The secret key is combined with the original message to create a hash.
 
